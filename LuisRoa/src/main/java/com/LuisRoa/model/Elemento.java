@@ -12,19 +12,20 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 
 public class Elemento {
-    
+    //cambios realizados
     //@NotBlank(message = "El nombre es obligatorio")
     //@Size(min = 2, max = 50, message = "El nombre debe tener entre 2 y 50 caracteres")
+    private int id;
     private String nombreElemento;
     private boolean disponibilidadElemento;
-    private String responsableElemento; // Corregido el nombre
+    private String responsableElemento;
     private LocalDateTime fechadeCreacionElemento;
     private String tipoElemento;
     private String cantidadElemento;
     
 
     private static final AtomicInteger contador = new AtomicInteger(1);
-    private int id;
+    
 
     
     
