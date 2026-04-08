@@ -43,16 +43,19 @@ public class ElementoRepository {
 
     public Elemento modificarElemento (int id, Elemento elemento){
         Elemento elementomodificado=buscarporId(id);
-        if (elementomodificado!=null){
-        elementomodificado.setNombreElemento(null);
-        elementomodificado.setCantidadElemento(null);
-        elementomodificado.setDisponibilidadElemento(false);
-        elementomodificado.setFechadeCreacionElemento(null);
-        elementomodificado.setTipoElemento(null);
-        elementomodificado.setResponsableElemnto(null);
-        }
-        return null;
+        if (elementomodificado != null) {
+        elementomodificado.setNombreElemento(elemento.getNombreElemento());
+        elementomodificado.setCantidadElemento(elemento.getCantidadElemento());
+        elementomodificado.setDisponibilidadElemento(elemento.isDisponibilidadElemento());
+        elementomodificado.setFechadeCreacionElemento(elemento.getFechadeCreacionElemento());
+        elementomodificado.setTipoElemento(elemento.getTipoElemento());
+        elementomodificado.setResponsableElemento(elemento.getResponsableElemento());
+        
+        return elementomodificado;
     }
+    
+    return null;
+}
 
     
     public boolean eliminarElemento(int id){
